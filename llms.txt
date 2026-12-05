@@ -39,6 +39,10 @@
 - [海上コンテナとJISコンテナの違い](https://atsjapan-container.com/guide/jis-vs-kaijo/): 鋼材・建築確認・価格
 - [固定資産税と建築確認の基本](https://atsjapan-container.com/guide/tax-kenchiku/): 確認先と一般的な考え方
 - [物置とコンテナ物置の違い](https://atsjapan-container.com/compare/shed-vs-container/): 選ぶときの判断軸
+- [20ftと40ftコンテナの違い](https://atsjapan-container.com/compare/20ft-vs-40ft/): 寸法・価格・1坪あたり・搬入
+- [購入の流れ・お支払い・納期](https://atsjapan-container.com/guide/purchase-flow/): 支払い方法・納期の目安・運搬の保証
+- [新品コンテナのカラー一覧](https://atsjapan-container.com/new/colors/): カラー別の価格
+- [特殊コンテナの種類と価格](https://atsjapan-container.com/kaijo/special/): フルシャッター・サイドオープン・貸倉庫用・リーファ
 - [コンテナ購入 名古屋](https://atsjapan-container.com/buy/nagoya/): 購入の流れと総額
 - [配送・運賃](https://atsjapan-container.com/haisou/): 地域別の運賃の目安
 - [よくある質問](https://atsjapan-container.com/faq/)
