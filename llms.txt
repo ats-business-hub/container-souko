@@ -27,6 +27,10 @@
 - [コンテナ倉庫の価格](https://atsjapan-container.com/use/warehouse-price/): 本体・運賃・加工の総額の目安
 - [事務所・店舗](https://atsjapan-container.com/use/office-shop/): JISコンテナと建築確認の進め方
 - [中古コンテナ 愛知](https://atsjapan-container.com/used/aichi/): 愛知県内の価格と総額
+- [コンテナハウスの価格](https://atsjapan-container.com/use/container-house/): 加工・ハウス製作と建築確認の費用の目安
+- [海上コンテナとJISコンテナの違い](https://atsjapan-container.com/guide/jis-vs-kaijo/): 鋼材・建築確認・価格
+- [固定資産税と建築確認の基本](https://atsjapan-container.com/guide/tax-kenchiku/): 確認先と一般的な考え方
+- [物置とコンテナ物置の違い](https://atsjapan-container.com/compare/shed-vs-container/): 選ぶときの判断軸
 - [コンテナ購入 名古屋](https://atsjapan-container.com/buy/nagoya/): 購入の流れと総額
 - [配送・運賃](https://atsjapan-container.com/haisou/): 地域別の運賃の目安
 - [よくある質問](https://atsjapan-container.com/faq/)
