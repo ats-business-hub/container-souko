@@ -15,7 +15,7 @@
 - 新品20ft: ¥398,000〜／新品40ft: ¥768,000〜／新品20ft シャッター付き: ¥530,000〜
 - 運賃の目安: 名古屋市内 ¥40,000〜、愛知県（名古屋市外）¥50,000〜（ヤードでのお引き取りは積込無料）
 - ラフタークレーン（必要な場合）: ¥68,000〜
-- 商品の性質上、返品はお受けしておりません。簡易的な加工から特殊加工、ハウス製作まで対応しております。
+- 商品の性質上、返品はお受けしておりません。このサイトはコンテナ単体の販売です。
 
 ## サイズの目安（外寸 mm）
 - 20ft: 6,058×2,438×2,591（約4.5坪）／40ft: 12,192×2,438×2,591（約9坪）／ハイキューブの高さ: 2,896
@@ -32,10 +32,10 @@
 - [中古コンテナ](https://atsjapan-container.com/used/): 中古海上コンテナの販売
 - [新品コンテナ](https://atsjapan-container.com/new/): 新品海上コンテナの販売
 - [コンテナの選び方](https://atsjapan-container.com/guide/how-to-choose/): 用途・サイズ・新品か中古か
-- [コンテナ倉庫の価格](https://atsjapan-container.com/use/warehouse-price/): 本体・運賃・加工の総額の目安
+- [コンテナ倉庫の価格](https://atsjapan-container.com/use/warehouse-price/): 本体・運賃の総額の目安
 - [事務所・店舗](https://atsjapan-container.com/use/office-shop/): JISコンテナと建築確認の進め方
 - [中古コンテナ 愛知](https://atsjapan-container.com/used/aichi/): 愛知県内の価格と総額
-- [コンテナハウスの価格](https://atsjapan-container.com/use/container-house/): 加工・ハウス製作と建築確認の費用の目安
+- [コンテナハウスに使うコンテナ](https://atsjapan-container.com/use/container-house/): JISコンテナと建築確認の目安
 - [海上コンテナとJISコンテナの違い](https://atsjapan-container.com/guide/jis-vs-kaijo/): 鋼材・建築確認・価格
 - [固定資産税と建築確認の基本](https://atsjapan-container.com/guide/tax-kenchiku/): 確認先と一般的な考え方
 - [物置とコンテナ物置の違い](https://atsjapan-container.com/compare/shed-vs-container/): 選ぶときの判断軸
