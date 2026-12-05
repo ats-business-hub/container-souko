@@ -17,10 +17,18 @@
 - ラフタークレーン（必要な場合）: ¥68,000〜
 - 商品の性質上、返品はお受けしておりません。簡易的な加工から特殊加工、ハウス製作まで対応しております。
 
+## サイズの目安（外寸 mm）
+- 20ft: 6,058×2,438×2,591（約4.5坪）／40ft: 12,192×2,438×2,591（約9坪）／ハイキューブの高さ: 2,896
+
+## 種類の違い（要約）
+- 倉庫・物置・ガレージ: 海上コンテナ（ISO規格）。事務所・店舗・住居など人が使う建物: JISコンテナ（建築確認に対応）。判断は特定行政庁。
+- くわしい比較: 海上コンテナとJISコンテナの違い、固定資産税と建築確認の基本（課税の判断は市区町村）。
+
 ## 主なページ
 - [商品一覧](https://atsjapan-container.com/products/): 新品・中古コンテナの全商品
-- [価格表](https://atsjapan-container.com/price/): サイズ・本体価格の一覧と総額の目安
+- [コンテナの価格](https://atsjapan-container.com/price/): サイズ・本体価格の一覧と総額の目安
 - [海上コンテナとは](https://atsjapan-container.com/kaijo/): 種類・サイズ・価格
+- [サイズ・寸法一覧](https://atsjapan-container.com/size/): 20ft・40ft・10ft・12ft
 - [中古コンテナ](https://atsjapan-container.com/used/): 中古海上コンテナの販売
 - [新品コンテナ](https://atsjapan-container.com/new/): 新品海上コンテナの販売
 - [コンテナの選び方](https://atsjapan-container.com/guide/how-to-choose/): 用途・サイズ・新品か中古か
