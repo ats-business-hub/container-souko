@@ -60,6 +60,7 @@
 - 海上コンテナとJISコンテナの違い: https://atsjapan-container.com/guide/jis-vs-kaijo/
 - 固定資産税と建築確認の基本: https://atsjapan-container.com/guide/tax-kenchiku/
 - 総額早見表: https://atsjapan-container.com/price/total/
+- コンテナの設置事例（倉庫・ガレージ）: https://atsjapan-container.com/cases/
 - 新品と中古の違い: https://atsjapan-container.com/compare/new-vs-used/
 - レンタルと購入の比較: https://atsjapan-container.com/compare/rental-vs-buy/
 - 会社情報: https://atsjapan-container.com/company/
