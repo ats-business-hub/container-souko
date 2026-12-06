@@ -28,6 +28,8 @@
 - [商品一覧](https://atsjapan-container.com/products/): 新品・中古コンテナの全商品
 - [コンテナの価格](https://atsjapan-container.com/price/): サイズ・本体価格の一覧と総額の目安
 - [コンテナ購入の総額早見表](https://atsjapan-container.com/price/total/): 本体＋運賃＋クレーンの総額の目安（お届け先別）
+- [新品と中古の違い](https://atsjapan-container.com/compare/new-vs-used/): 価格差・外観・色・向く用途の比較
+- [レンタルと購入の比較](https://atsjapan-container.com/compare/rental-vs-buy/): 購入の総額と月額レンタル料の例で比べる
 - [海上コンテナとは](https://atsjapan-container.com/kaijo/): 種類・サイズ・価格
 - [サイズ・寸法一覧](https://atsjapan-container.com/size/): 20ft・40ft・10ft・12ft
 - [中古コンテナ](https://atsjapan-container.com/used/): 中古海上コンテナの販売

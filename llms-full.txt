@@ -41,6 +41,7 @@
 - 固定資産税の課税の可否は市区町村が判断する。一般論と確認先はサイトの「固定資産税と建築確認の基本」を参照。当社は税務の判断は行っていない。
 
 ## よくある事実
+- 新品と中古の本体価格差（下限どうし）: 20ftは¥88,000、40ftノーマルは¥308,000。運賃とクレーンは新品・中古で同じ表で考える。
 - 中古はグレー塗装済みで、使われてきたコンテナのためキズ・サビ・へこみがある場合がある。
 - 見積りは無料。設置先の市区町村と希望のサイズ・新品か中古かを知らせてほしい。
 - 見学は、事前にご連絡のうえ、ご見学いただけます。
@@ -58,4 +59,7 @@
 - コンテナハウスの価格: https://atsjapan-container.com/use/container-house/
 - 海上コンテナとJISコンテナの違い: https://atsjapan-container.com/guide/jis-vs-kaijo/
 - 固定資産税と建築確認の基本: https://atsjapan-container.com/guide/tax-kenchiku/
+- 総額早見表: https://atsjapan-container.com/price/total/
+- 新品と中古の違い: https://atsjapan-container.com/compare/new-vs-used/
+- レンタルと購入の比較: https://atsjapan-container.com/compare/rental-vs-buy/
 - 会社情報: https://atsjapan-container.com/company/
