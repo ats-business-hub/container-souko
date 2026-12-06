@@ -63,4 +63,8 @@
 - コンテナの設置事例（倉庫・ガレージ）: https://atsjapan-container.com/cases/
 - 新品と中古の違い: https://atsjapan-container.com/compare/new-vs-used/
 - レンタルと購入の比較: https://atsjapan-container.com/compare/rental-vs-buy/
+- 中古コンテナの値段の内訳: https://atsjapan-container.com/guide/used-price-breakdown/
+- コンテナのサビ対策: https://atsjapan-container.com/guide/rust/
+- コンテナは何年もつ？耐用年数: https://atsjapan-container.com/guide/lifespan/
+- コンテナの運搬方法: https://atsjapan-container.com/guide/transport/
 - 会社情報: https://atsjapan-container.com/company/
