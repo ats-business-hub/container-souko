@@ -67,4 +67,5 @@
 - コンテナのサビ対策: https://atsjapan-container.com/guide/rust/
 - コンテナは何年もつ？耐用年数: https://atsjapan-container.com/guide/lifespan/
 - コンテナの運搬方法: https://atsjapan-container.com/guide/transport/
+- コンテナの置き方と地面の条件: https://atsjapan-container.com/guide/placement/
 - 会社情報: https://atsjapan-container.com/company/
