@@ -47,6 +47,9 @@
 - [購入の流れ・お支払い・納期](https://atsjapan-container.com/guide/purchase-flow/): 支払い方法・納期の目安・運搬の保証
 - [コンテナの置き方と地面の条件](https://atsjapan-container.com/guide/placement/): 基礎なしで置けるか・地面の水平と固さ
 - [40ftコンテナの運搬・クレーン・設置](https://atsjapan-container.com/guide/40ft-delivery/): 搬入条件・クレーン・費用
+- [設備・機械を入れるコンテナで確認すること](https://atsjapan-container.com/guide/equipment-checklist/): 床・換気と熱・結露・電源・扉の開口
+- [設備を入れるコンテナは新品と中古どちら？](https://atsjapan-container.com/guide/equipment-new-vs-used/): 床・雨漏れ・価格で比べる
+- [設備を入れたコンテナの移動](https://atsjapan-container.com/guide/equipment-move/): 運ぶ前に確認すること
 - [コンテナの結露対策](https://atsjapan-container.com/guide/condensation/): 結露が起きる理由・雨漏れとの見分け方・置き方と保管の工夫
 - [新品コンテナのカラー一覧](https://atsjapan-container.com/new/colors/): カラー別の価格
 - [特殊コンテナの種類と価格](https://atsjapan-container.com/kaijo/special/): フルシャッター・サイドオープン・貸倉庫用・リーファ

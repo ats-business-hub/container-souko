@@ -70,4 +70,7 @@
 - コンテナの置き方と地面の条件: https://atsjapan-container.com/guide/placement/
 - コンテナの結露対策: https://atsjapan-container.com/guide/condensation/
 - 40ftコンテナの運搬・クレーン・設置: https://atsjapan-container.com/guide/40ft-delivery/
+- 設備・機械を入れるコンテナで確認すること: https://atsjapan-container.com/guide/equipment-checklist/
+- 設備を入れるコンテナは新品と中古どちら？: https://atsjapan-container.com/guide/equipment-new-vs-used/
+- 設備を入れたコンテナの移動: https://atsjapan-container.com/guide/equipment-move/
 - 会社情報: https://atsjapan-container.com/company/
