@@ -93,3 +93,4 @@
 - [コンテナの種類一覧](https://atsjapan-container.com/guide/container-types/): サイズ・新品か中古か・扉・規格・特殊タイプの違いと価格
 - [コンテナ倉庫のメリット・デメリット](https://atsjapan-container.com/guide/warehouse-merit/): 置くだけで使える利点と、結露・サビ・建築確認などの注意点
 - [コンテナに固定資産税はかかる？](https://atsjapan-container.com/guide/property-tax/): 家屋とされる3つの要件と、市区町村への確認の仕方
+- 20ftコンテナハウス（内装・電気工事あり）: https://atsjapan-container.com/products/20ft-container-house/（内装工事・電気工事済みの20ftコンテナハウス。価格は税別¥1,850,000）
