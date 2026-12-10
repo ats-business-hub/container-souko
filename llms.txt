@@ -72,5 +72,8 @@
 - [見学のご案内](https://atsjapan-container.com/guide/visit/): 弥富ヤード・アクセスと連絡先
 - [シャッター付きコンテナと観音扉の違い](https://atsjapan-container.com/guide/shutter-vs-swing-door/): 開き方・前方のスペース・価格
 - [コンテナの見積りに必要な写真](https://atsjapan-container.com/guide/quote-photos/): 設置場所の写真の撮り方
+- [コンテナの種類一覧](https://atsjapan-container.com/guide/container-types/): サイズ・新品か中古か・扉・規格・特殊タイプの違いと価格
+- [コンテナ倉庫のメリット・デメリット](https://atsjapan-container.com/guide/warehouse-merit/): 置くだけで使える利点と、結露・サビ・建築確認などの注意点
+- [コンテナに固定資産税はかかる？](https://atsjapan-container.com/guide/property-tax/): 家屋とされる3つの要件と、市区町村への確認の仕方
 ## 関連サイト
 - [ATS, Japan 公式サイト](https://www.ats-japan.com/)
