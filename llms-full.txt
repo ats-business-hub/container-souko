@@ -94,3 +94,6 @@
 - [コンテナ倉庫のメリット・デメリット](https://atsjapan-container.com/guide/warehouse-merit/): 置くだけで使える利点と、結露・サビ・建築確認などの注意点
 - [コンテナに固定資産税はかかる？](https://atsjapan-container.com/guide/property-tax/): 家屋とされる3つの要件と、市区町村への確認の仕方
 - 20ftコンテナハウス（内装・電気工事あり）: https://atsjapan-container.com/products/20ft-container-house/（内装工事・電気工事済みの20ftコンテナハウス。価格は税別¥1,850,000）
+- [コンテナ購入で追加費用がかかるのはどんなとき？](https://atsjapan-container.com/guide/extra-costs/): 運賃・クレーン・基礎・建築確認申請・手数料など、見積り以外にかかる費用
+- [コンテナの納期は？注文から届くまで](https://atsjapan-container.com/guide/delivery-time/): 納期の目安（2〜3週間）、お支払いの時期、キャンセルの扱い
+- [中古コンテナの見学で確認するポイント](https://atsjapan-container.com/guide/used-visit-checklist/): サビ・扉まわり・床・屋根のチェックと、見学の前にお知らせいただきたいこと
