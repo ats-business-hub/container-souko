@@ -78,3 +78,15 @@
 - 中古コンテナを安く買うには？費用を抑える6つの考え方: https://atsjapan-container.com/guide/used-cheap/
 - ハイキューブコンテナは標準と何が違う？: https://atsjapan-container.com/guide/high-cube-difference/
 - 会社情報: https://atsjapan-container.com/company/
+- [コンテナの種類と選び方](https://atsjapan-container.com/guide/how-to-choose/): 用途・サイズ・新品か中古か・扉の形
+- [購入の流れ・お支払い・納期](https://atsjapan-container.com/guide/purchase-flow/): 支払い方法・納期の目安・運搬の保証
+- [コンテナの設置場所と基礎](https://atsjapan-container.com/guide/foundation/): 置く前の確認チェックと、見積りのときにいただきたい写真
+- [建築確認コンテナ（必要なケース）](https://atsjapan-container.com/guide/kenchiku-kakunin/): 建築確認が必要なケースと費用の目安
+- [中古コンテナの状態の見方](https://atsjapan-container.com/guide/used-condition/): サビ・扉・床・屋根のチェック
+- [中古コンテナの値段の内訳](https://atsjapan-container.com/guide/used-price-breakdown/): 本体・運搬費・クレーンで総額はいくらか
+- [コンテナのサビ対策](https://atsjapan-container.com/guide/rust/): サビの原因と塗装・置き方・点検の基本
+- [コンテナは何年もつ？耐用年数](https://atsjapan-container.com/guide/lifespan/): 耐用年数と寿命の目安
+- [コンテナの運搬方法](https://atsjapan-container.com/guide/transport/): ユニック・平ボディ・トレーラーとクレーンの使い分け
+- [見学のご案内](https://atsjapan-container.com/guide/visit/): 弥富ヤード・アクセスと連絡先
+- [シャッター付きコンテナと観音扉の違い](https://atsjapan-container.com/guide/shutter-vs-swing-door/): 開き方・前方のスペース・価格
+- [コンテナの見積りに必要な写真](https://atsjapan-container.com/guide/quote-photos/): 設置場所の写真の撮り方
