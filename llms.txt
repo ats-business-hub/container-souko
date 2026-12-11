@@ -80,5 +80,8 @@
 - [コンテナ購入で追加費用がかかるのはどんなとき？](https://atsjapan-container.com/guide/extra-costs/): 運賃・クレーン・基礎・建築確認申請・手数料など、見積り以外にかかる費用
 - [コンテナの納期は？注文から届くまで](https://atsjapan-container.com/guide/delivery-time/): 納期の目安（2〜3週間）、お支払いの時期、キャンセルの扱い
 - [中古コンテナの見学で確認するポイント](https://atsjapan-container.com/guide/used-visit-checklist/): サビ・扉まわり・床・屋根のチェックと、見学の前にお知らせいただきたいこと
+- [コンテナの価格は何で決まる？](https://atsjapan-container.com/guide/price-factors/): サイズ・新品か中古か・扉・高さ・規格による価格の違い
+- [防災倉庫と物置の違い](https://atsjapan-container.com/guide/bousai-vs-shed/): 備蓄用にコンテナを使うときの選び方と価格
+- [中古のコンテナでコンテナハウスはできる？](https://atsjapan-container.com/guide/used-container-house/): 建築確認の考え方とJISコンテナ、費用の目安
 ## 関連サイト
 - [ATS, Japan 公式サイト](https://www.ats-japan.com/)
