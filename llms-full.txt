@@ -136,10 +136,10 @@
 - [物置用コンテナ・コンテナ物置とは？物置との違い](https://atsjapan-container.com/compare/shed-vs-container/): 物置コンテナ（コンテナ物置）と市販の物置の違い。中古10ft ¥270,000〜、中古12ft ¥290,000〜、中古20ft ¥310,000〜（税別・本体価格）。置く場所・搬入・費用・行政の扱いの判断ポイントをまとめました。（情報の更新日：2026年12月24日）
 - [コンテナ購入の流れ・お支払い・納期](https://atsjapan-container.com/guide/purchase-flow/): コンテナ購入の流れ、お支払い方法、納期の目安。お届けはおおよそ2〜3週間が目安（トラックの空き状況による）。運搬の保証、キャンセル、返品なしの案内も。税別。（情報の更新日：2026年12月25日）
 - [20ftと40ftコンテナの違い](https://atsjapan-container.com/compare/20ft-vs-40ft/): 20ftと40ftコンテナを比較。外寸、広さ（約4.5坪と約9坪）、中古¥310,000〜と¥460,000〜、新品¥398,000〜と¥768,000〜（税別）、1坪あたりの本体価格、運搬車両の違い。（情報の更新日：2026年12月24日）
-- [新品コンテナのカラー一覧と価格](https://atsjapan-container.com/new/colors/): 新品海上コンテナの掲載カラーを一覧に。新品20ft ¥398,000〜（13色）、20ftハイキューブ、40ftハイキューブ、12ftの価格（税別）と商品ページへのリンク。
+- [新品コンテナのカラー一覧と価格](https://atsjapan-container.com/new/colors/): 新品海上コンテナの掲載カラーを一覧に。新品20ft ¥398,000〜（13色）、20ftハイキューブ、40ftハイキューブ、12ftの価格（税別）と商品ページへのリンク。（情報の更新日：2026年12月25日）
 - [特殊コンテナの種類と価格](https://atsjapan-container.com/kaijo/special/): フルシャッター、フルサイドオープン、オープントップ、貸倉庫用ドア付き、リーファなど特殊コンテナの種類と本体価格（税別／税込目安）。新品20ft側面フルシャッター¥680,000〜。（情報の更新日：2026年12月25日）
 - [コンテナ購入の総額早見表](https://atsjapan-container.com/price/total/): コンテナ購入の総額の目安を、お届け先別・サイズ別の一覧に。中古20ft・新品20ft・シャッター付き20ftの本体＋運賃、クレーンが必要な場合の合計（税別・税込目安）。見積り無料。（情報の更新日：2026年12月24日）
-- [新品コンテナと中古コンテナの違い](https://atsjapan-container.com/compare/new-vs-used/): 新品コンテナと中古コンテナの違いを比較。20ftは中古¥310,000〜・新品¥398,000〜（差¥88,000）、40ftは中古¥460,000〜・新品¥768,000〜（税別）。外観・色・向く用途・運賃の考え方。
+- [新品コンテナと中古コンテナの違い](https://atsjapan-container.com/compare/new-vs-used/): 新品コンテナと中古コンテナの違いを比較。20ftは中古¥310,000〜・新品¥398,000〜（差¥88,000）、40ftは中古¥460,000〜・新品¥768,000〜（税別）。外観・色・向く用途・運賃の考え方。（情報の更新日：2026年12月25日）
 - [コンテナを利用するならレンタルと購入のどちらがよいですか？総額と月数で比べる（税別）](https://atsjapan-container.com/compare/rental-vs-buy/): コンテナを利用するならレンタルと購入のどちらがよいですか？購入の総額（中古20ftを名古屋市内へ配送して¥350,000〜・税別）と月額レンタル料の例で、何か月使うと購入が有利になるかを比較。購入後に置き場所を変える場合の注意もまとめました。（情報の更新日：2026年12月24日）
 - [コンテナの設置事例](https://atsjapan-container.com/cases/): コンテナの設置事例13件。倉庫・保管庫・ガレージとして置いた新品・中古の20ft・40ft・12ft・10ftを、エリア・サイズ・用途つきで紹介。写真と内容はATS, Japan公式サイトの掲載にもとづきます。（情報の更新日：2026年12月25日）
 - [中古コンテナの値段と運搬費の内訳](https://atsjapan-container.com/guide/used-price-breakdown/): 中古コンテナの値段と運搬費（運賃）の内訳を解説。本体価格（中古20ft ¥310,000〜）に、運搬費（名古屋市内 ¥40,000〜、愛知県（名古屋市外）¥50,000〜）とクレーン（¥68,000〜）を足した総額の目安を、お届け先別にまとめました（税別・本体価格）。（情報の更新日：2026年12月24日）
@@ -160,7 +160,7 @@
 - [コンテナの見積りに必要な写真](https://atsjapan-container.com/guide/quote-photos/): コンテナの見積りに必要な写真の撮り方。前面道路から敷地を写した写真（道幅がわかるもの）、置きたい場所の写真、上空の電線・樹木が写る写真。あわせてお知らせいただきたいこと（設置場所の市区町村・サイズ・新品か中古か・使い道・時期）と、クレーンの要否の確認を解説。
 - [コンテナの種類一覧](https://atsjapan-container.com/guide/container-types/): コンテナの種類を5つの切り口（サイズ・新品か中古か・扉・規格・特殊タイプ）で整理。10ft・12ft・20ft・40ft・ハイキューブ、観音扉とシャッター、海上コンテナとJISコンテナ、側面フルシャッター・リーファなどの違いと本体価格（中古20ft ¥310,000〜、新品20ft ¥398,000〜、税別）。（情報の更新日：2026年12月25日）
 - [コンテナ倉庫のメリット・デメリット](https://atsjapan-container.com/guide/warehouse-merit/): コンテナ倉庫のメリット（置くだけで使える・保管スペースを増やしやすい・広さの目安がわかりやすい）とデメリット（結露・サビ・建築確認・搬入条件）を整理。コンテナ販売で倉庫を買うときのポイントと価格は、中古20ft ¥310,000〜、新品20ft ¥398,000〜（税別・本体価格）。（情報の更新日：2026年12月24日）
-- [コンテナに固定資産税はかかる？](https://atsjapan-container.com/guide/property-tax/): コンテナに固定資産税はかかる？課税の可否は設置場所の市区町村が判断します。自治体が説明する「外気分断性・土地への定着性・用途性」の3要件、置くだけの場合の考え方、建築確認との違い、確認するときに伝えること（建築確認申請 ¥350,000〜、税別）を解説。
+- [コンテナに固定資産税はかかる？](https://atsjapan-container.com/guide/property-tax/): コンテナに固定資産税はかかる？課税の可否は設置場所の市区町村が判断します。自治体が説明する「外気分断性・土地への定着性・用途性」の3要件、置くだけの場合の考え方、建築確認との違い、確認するときに伝えること（建築確認申請 ¥350,000〜、税別）を解説。（情報の更新日：2026年12月25日）
 - [コンテナ購入で追加費用がかかるのはどんなとき？見積りに含まれるもの・別にかかるもの](https://atsjapan-container.com/guide/extra-costs/): コンテナ購入で本体価格のほかにかかる費用を整理。運賃（名古屋市内 ¥40,000〜）、クレーン（¥68,000〜）、基礎・地面の準備、建築確認申請（¥350,000〜）、お支払いの手数料など、かかるときと目安（税別）を解説。（情報の更新日：2026年12月25日）
 - [コンテナの納期は？注文から届くまで2〜3週間が目安](https://atsjapan-container.com/guide/delivery-time/): コンテナの納期は、コンテナ単体のお届けでおおよそ2〜3週間後が目安。注文（ご契約）から届くまでの流れ、お支払いの時期（銀行振込は契約完了後1週間以内）、キャンセルの扱い、急ぎの場合の相談の仕方を解説。
 - [中古コンテナ販売のポイント・注意点](https://atsjapan-container.com/guide/used-visit-checklist/): 中古コンテナ販売で購入前に確認したいポイントと注意点。見学では、サビ・凹み・塗装、扉まわり（開閉・ハンドル・ロッド・パッキン）、内部（床・天井と屋根・におい）を見ます。返品はお受けしていないため、事前にご連絡のうえ、ご見学いただけます。中古20ft ¥310,000〜（税別）。（情報の更新日：2026年12月24日）
@@ -225,16 +225,16 @@
 - [サイト内のページ一覧](https://atsjapan-container.com/page-list/): ATS, Japanのコンテナ販売サイト内のページ一覧。海上コンテナの商品ページ、中古・新品、コンテナ倉庫・ガレージ、建築確認、配送エリア。（情報の更新日：2026年12月24日）
 
 ## 掲載商品（本体価格・税別／税込目安）
-- [新品20ft海上コンテナ（アンスラサイトグレー）](https://atsjapan-container.com/products/new-20ft-container-anthracite-gray/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
-- [新品20ft海上コンテナ（ブラック）](https://atsjapan-container.com/products/new-20ft-container-black/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
-- [新品20ft海上コンテナ（ブルー）](https://atsjapan-container.com/products/new-20ft-container-blue/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
-- [新品20ft海上コンテナ（ブラウン）](https://atsjapan-container.com/products/new-20ft-container-brown/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
+- [新品20ft海上コンテナ（アンスラサイトグレー）](https://atsjapan-container.com/products/new-20ft-container-anthracite-gray/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
+- [新品20ft海上コンテナ（ブラック）](https://atsjapan-container.com/products/new-20ft-container-black/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
+- [新品20ft海上コンテナ（ブルー）](https://atsjapan-container.com/products/new-20ft-container-blue/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
+- [新品20ft海上コンテナ（ブラウン）](https://atsjapan-container.com/products/new-20ft-container-brown/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
 - [新品20ft海上コンテナ（グレーベージュ）](https://atsjapan-container.com/products/new-20ft-container-gray-beige/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
 - [新品20ft海上コンテナ（グレーブラウン）](https://atsjapan-container.com/products/new-20ft-container-gray-brown/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
 - [新品20ft海上コンテナ（グレー）](https://atsjapan-container.com/products/new-20ft-container-gray/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
 - [新品20ft海上コンテナ（グリーン）](https://atsjapan-container.com/products/new-20ft-container-green/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
-- [新品20ft海上コンテナ（マウスグレー）](https://atsjapan-container.com/products/new-20ft-container-mouse-gray/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
-- [新品20ft海上コンテナ（ピンク）](https://atsjapan-container.com/products/new-20ft-container-pink/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
+- [新品20ft海上コンテナ（マウスグレー）](https://atsjapan-container.com/products/new-20ft-container-mouse-gray/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
+- [新品20ft海上コンテナ（ピンク）](https://atsjapan-container.com/products/new-20ft-container-pink/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜（情報の更新日：2026年12月25日）
 - [新品20ft海上コンテナ（レシーダグリーン）](https://atsjapan-container.com/products/new-20ft-container-reseda-green/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
 - [新品20ft海上コンテナ（ホワイト）](https://atsjapan-container.com/products/new-20ft-container-white/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
 - [新品20ft海上コンテナ（ワインレッド）](https://atsjapan-container.com/products/new-20ft-container-winered/): 新品・20ft・¥398,000〜（税別）／税込目安 ¥437,800〜
@@ -262,7 +262,7 @@
 - [新品40ftハイキューブJISコンテナ](https://atsjapan-container.com/products/new-40fthc-jis-container/): 新品・40ft・¥2,180,000〜（税別）／税込目安 ¥2,398,000〜
 - [12フィート海上コンテナ（新品）](https://atsjapan-container.com/products/new12ft-container/): 新品・12ft・¥540,000〜（税別）／税込目安 ¥594,000〜
 - [新品12ft海上コンテナ（グレー）](https://atsjapan-container.com/products/new-12ft-container-gray/): 新品・12ft・¥648,000〜（税別）／税込目安 ¥712,800〜
-- [新品12ft海上コンテナ（カーキ）](https://atsjapan-container.com/products/new-12ft-container-khaki/): 新品・12ft・¥648,000〜（税別）／税込目安 ¥712,800〜
+- [新品12ft海上コンテナ（カーキ）](https://atsjapan-container.com/products/new-12ft-container-khaki/): 新品・12ft・¥648,000〜（税別）／税込目安 ¥712,800〜（情報の更新日：2026年12月25日）
 - [10フィート海上コンテナ（新品）](https://atsjapan-container.com/products/new10ft-container/): 新品・10ft・¥420,000〜（税別）／税込目安 ¥462,000〜
 - [新品10ft海上コンテナ（クリーム）](https://atsjapan-container.com/products/new-10ft-container-cream/): 新品・10ft・¥598,000〜（税別）／税込目安 ¥657,800〜
 - [新品6.5ft海上コンテナ（カーキ）](https://atsjapan-container.com/products/new-6-5ft-container-khaki/): 新品・その他・¥438,000〜（税別）／税込目安 ¥481,800〜
@@ -271,8 +271,8 @@
 - [中古20ft海上コンテナ シャッター付き](https://atsjapan-container.com/products/used-20ft-container-shutter/): 中古・20ft・¥460,000〜（税別）／税込目安 ¥506,000〜（情報の更新日：2026年12月25日）
 - [中古20ftリーファコンテナ（冷凍冷蔵）　ユニットなし](https://atsjapan-container.com/products/used-20ft-reefer-container-no-unit/): 中古・20ft・¥548,000〜（税別）／税込目安 ¥602,800〜
 - [20フィート カスタムコンテナ（中古・改造）](https://atsjapan-container.com/products/custom20ft-container/): 中古・20ft・¥555,000〜（税別）／税込目安 ¥610,500〜
-- [中古40ftコンテナ ノーマル（グレー塗装済み）](https://atsjapan-container.com/products/used-40ft-container/): 中古・40ft・¥460,000〜（税別）／税込目安 ¥506,000〜
-- [中古40ftハイキューブコンテナ（グレー塗装済み）](https://atsjapan-container.com/products/used-40ft-hc-container/): 中古・40ft・¥490,000〜（税別）／税込目安 ¥539,000〜
+- [中古40ftコンテナ ノーマル（グレー塗装済み）](https://atsjapan-container.com/products/used-40ft-container/): 中古・40ft・¥460,000〜（税別）／税込目安 ¥506,000〜（情報の更新日：2026年12月25日）
+- [中古40ftハイキューブコンテナ（グレー塗装済み）](https://atsjapan-container.com/products/used-40ft-hc-container/): 中古・40ft・¥490,000〜（税別）／税込目安 ¥539,000〜（情報の更新日：2026年12月25日）
 - [40フィート ハイキューブ カスタムコンテナ（中古・改造）](https://atsjapan-container.com/products/custom40ft-container/): 中古・40ft・¥1,123,000〜（税別）／税込目安 ¥1,235,300〜
 - [中古40ftハイキューブ海上コンテナ 側面フルシャッター付き 塗装済み](https://atsjapan-container.com/products/used-40fthc-container-full-shutter-painted/): 中古・40ft・¥1,300,000〜（税別）／税込目安 ¥1,430,000〜
 - [中古40ftリーファコンテナ（冷凍冷蔵）　ユニットなし](https://atsjapan-container.com/products/used-40ft-reefer-container-no-unit/): 中古・40ft・お見積り
