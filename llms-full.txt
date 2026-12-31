@@ -356,3 +356,5 @@
 
 ## 関連サイト
 - [ATS, Japan 公式サイト](https://www.ats-japan.com/)
+- [ATS,Japan TV（コンテナ解説動画）](https://atsjapan-tv.com/)
+- [防災コンテナ・防災倉庫](https://atsjapan-bousai.com/)
